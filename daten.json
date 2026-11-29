@@ -1289,6 +1289,13 @@
      "name": "Geldbeutel",
      "spec": "",
      "u": 1795219200000
+    },
+    {
+     "cat": "kleidung",
+     "id": "r606fj4",
+     "name": "Gürtel",
+     "spec": "",
+     "u": 1795953441613
     }
    ],
    "kind": "pack",
@@ -2278,6 +2285,6 @@
    "veggie": false
   }
  ],
- "updatedAt": 1795806789722,
+ "updatedAt": 1795953444628,
  "version": 2
 }
