@@ -1303,6 +1303,13 @@
      "name": "Sicherheitsschuhe",
      "spec": "",
      "u": 1796107625149
+    },
+    {
+     "cat": "kleidung",
+     "id": "ef3h4vr",
+     "name": "Helm",
+     "spec": "",
+     "u": 1796107639045
     }
    ],
    "kind": "pack",
@@ -2292,6 +2299,6 @@
    "veggie": false
   }
  ],
- "updatedAt": 1796107629377,
+ "updatedAt": 1796107641876,
  "version": 2
 }
