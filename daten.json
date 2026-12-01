@@ -1296,6 +1296,13 @@
      "name": "Gürtel",
      "spec": "",
      "u": 1795953441613
+    },
+    {
+     "cat": "kleidung",
+     "id": "xbkq9yi",
+     "name": "Sicherheitsschuhe",
+     "spec": "",
+     "u": 1796107625149
     }
    ],
    "kind": "pack",
@@ -2285,6 +2292,6 @@
    "veggie": false
   }
  ],
- "updatedAt": 1795953444628,
+ "updatedAt": 1796107629377,
  "version": 2
 }
