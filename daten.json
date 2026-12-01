@@ -1310,6 +1310,13 @@
      "name": "Helm",
      "spec": "",
      "u": 1796107639045
+    },
+    {
+     "cat": "kleidung",
+     "id": "da1996w",
+     "name": "Weste",
+     "spec": "",
+     "u": 1796107644732
     }
    ],
    "kind": "pack",
@@ -2299,6 +2306,6 @@
    "veggie": false
   }
  ],
- "updatedAt": 1796107641876,
+ "updatedAt": 1796107647756,
  "version": 2
 }
