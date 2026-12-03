@@ -1317,6 +1317,13 @@
      "name": "Weste",
      "spec": "",
      "u": 1796107644732
+    },
+    {
+     "cat": "technik",
+     "id": "stvge49",
+     "name": "Testotassen/Blöcke/Gummibärchen",
+     "spec": "",
+     "u": 1796321751504
     }
    ],
    "kind": "pack",
@@ -2306,6 +2313,6 @@
    "veggie": false
   }
  ],
- "updatedAt": 1796107647756,
+ "updatedAt": 1796321755472,
  "version": 2
 }
