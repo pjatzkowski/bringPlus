@@ -2001,6 +2001,13 @@
      "name": "Folsäure",
      "spec": "",
      "u": 1796463194797
+    },
+    {
+     "cat": "haushalt",
+     "id": "2j5g8uc",
+     "name": "Magnesium",
+     "spec": "",
+     "u": 1796463227934
     }
    ],
    "kind": "pack",
@@ -2331,6 +2338,6 @@
    "veggie": false
   }
  ],
- "updatedAt": 1796463197714,
+ "updatedAt": 1796463230898,
  "version": 2
 }
