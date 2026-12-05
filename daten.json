@@ -1994,7 +1994,15 @@
    "excludes": [],
    "id": "packliste-anika",
    "includes": [],
-   "items": [],
+   "items": [
+    {
+     "cat": "haushalt",
+     "id": "orgmbyy",
+     "name": "Folsäure",
+     "spec": "",
+     "u": 1796463194797
+    }
+   ],
    "kind": "pack",
    "name": "Packliste Anika",
    "u": 1796463143124
@@ -2323,6 +2331,6 @@
    "veggie": false
   }
  ],
- "updatedAt": 1796463146035,
+ "updatedAt": 1796463197714,
  "version": 2
 }
