@@ -141,7 +141,7 @@
   "recipe:chefkochde-r5ed": 1795605965361,
   "recipe:instagramcom-7d4t": 1795277956078
  },
- "listOrderU": 1795273804948,
+ "listOrderU": 1796463143124,
  "lists": [
   {
    "emoji": "🧺",
@@ -1988,6 +1988,16 @@
    "name": "Grillen im Sommer",
    "servings": 8,
    "u": 1795478400000
+  },
+  {
+   "emoji": "🧳",
+   "excludes": [],
+   "id": "packliste-anika",
+   "includes": [],
+   "items": [],
+   "kind": "pack",
+   "name": "Packliste Anika",
+   "u": 1796463143124
   }
  ],
  "recipes": [
@@ -2313,6 +2323,6 @@
    "veggie": false
   }
  ],
- "updatedAt": 1796321755472,
+ "updatedAt": 1796463146035,
  "version": 2
 }
