@@ -1335,7 +1335,274 @@
    "excludes": [],
    "id": "einkaufszettel",
    "includes": [],
-   "items": [],
+   "items": [
+    {
+     "cat": "kuehl",
+     "id": "jl2t102",
+     "name": "Milch",
+     "spec": "normal",
+     "u": 1796625681354
+    },
+    {
+     "cat": "kuehl",
+     "id": "ghejeek",
+     "name": "Joghurt",
+     "spec": "vegan, Vanille (Alpro)",
+     "u": 1796625681355
+    },
+    {
+     "cat": "kuehl",
+     "id": "0luaef8",
+     "name": "Käse",
+     "spec": "vegan",
+     "u": 1796625681355
+    },
+    {
+     "cat": "frueh",
+     "id": "iscdvl3",
+     "name": "Toastbrot",
+     "spec": "",
+     "u": 1796625681355
+    },
+    {
+     "cat": "kuehl",
+     "id": "4k97gvs",
+     "name": "Käse",
+     "spec": "Leerdammer",
+     "u": 1796625681355
+    },
+    {
+     "cat": "obst",
+     "id": "e2g1brx",
+     "name": "Möhren",
+     "spec": "",
+     "u": 1796625681355
+    },
+    {
+     "cat": "vorrat",
+     "id": "4fgimbn",
+     "name": "Schwarze Bohnen",
+     "spec": "",
+     "u": 1796625681355
+    },
+    {
+     "cat": "vorrat",
+     "id": "iixnuuq",
+     "name": "Kichererbsen",
+     "spec": "",
+     "u": 1796625681355
+    },
+    {
+     "cat": "vorrat",
+     "id": "oxzidpd",
+     "name": "Tomatensuppe",
+     "spec": "",
+     "u": 1796625681355
+    },
+    {
+     "cat": "obst",
+     "id": "1dexo22",
+     "name": "Kiwi",
+     "spec": "",
+     "u": 1796625681355
+    },
+    {
+     "cat": "kuehl",
+     "id": "ozj2gw7",
+     "name": "Käse",
+     "spec": "zarte Scheiben",
+     "u": 1796625681355
+    },
+    {
+     "cat": "getraenk",
+     "id": "cku3x8d",
+     "name": "Orangensaft",
+     "spec": "",
+     "u": 1796625681355
+    },
+    {
+     "cat": "getraenk",
+     "id": "nohd3wx",
+     "name": "Apfelsaft",
+     "spec": "naturtrüb",
+     "u": 1796625681355
+    },
+    {
+     "cat": "vorrat",
+     "id": "dywti08",
+     "name": "Chili sin Carne",
+     "spec": "",
+     "u": 1796625681355
+    },
+    {
+     "cat": "tiefkuehl-u9u",
+     "id": "s1528vx",
+     "name": "Laugenstangen",
+     "spec": "",
+     "u": 1796625681355
+    },
+    {
+     "cat": "tiefkuehl-u9u",
+     "id": "zq03m70",
+     "name": "Pizza",
+     "spec": "vegan",
+     "u": 1796625681355
+    },
+    {
+     "cat": "vorrat",
+     "id": "fgz5wy3",
+     "name": "Tomatenmark",
+     "spec": "",
+     "u": 1796625681355
+    },
+    {
+     "cat": "tiefkuehl-u9u",
+     "id": "5op7of4",
+     "name": "Piccolinis",
+     "spec": "",
+     "u": 1796625681355
+    },
+    {
+     "cat": "tiefkuehl-u9u",
+     "id": "khdo7i3",
+     "name": "Pommes",
+     "spec": "",
+     "u": 1796625681355
+    },
+    {
+     "cat": "aufschnitt",
+     "id": "q81qqpe",
+     "name": "Salami",
+     "spec": "",
+     "u": 1796625681355
+    },
+    {
+     "cat": "aufschnitt",
+     "id": "x7zswqp",
+     "name": "Frikadellen",
+     "spec": "vegan",
+     "u": 1796625681355
+    },
+    {
+     "cat": "obst",
+     "id": "75szdmt",
+     "name": "Tomätchen",
+     "spec": "",
+     "u": 1796625681355
+    },
+    {
+     "cat": "obst",
+     "id": "q72iiw5",
+     "name": "Äpfel",
+     "spec": "Elstar oder Pink Lady",
+     "u": 1796625681355
+    },
+    {
+     "cat": "obst",
+     "id": "c44hld6",
+     "name": "Bananen",
+     "spec": "",
+     "u": 1796625681355
+    },
+    {
+     "cat": "obst",
+     "id": "si27tri",
+     "name": "Gurke",
+     "spec": "",
+     "u": 1796625681355
+    },
+    {
+     "cat": "kuehl",
+     "id": "xlec0or",
+     "name": "Hafermilch",
+     "spec": "Oatly",
+     "u": 1796625681355
+    },
+    {
+     "cat": "kuehl",
+     "id": "4a7989r",
+     "name": "Joghurt",
+     "spec": "",
+     "u": 1796625681355
+    },
+    {
+     "cat": "kuehl",
+     "id": "dng1g6f",
+     "name": "Käse",
+     "spec": "",
+     "u": 1796625681355
+    },
+    {
+     "cat": "frueh",
+     "id": "li8rk7c",
+     "name": "Müsli",
+     "spec": "",
+     "u": 1796625681355
+    },
+    {
+     "cat": "haushalt",
+     "id": "o46you6",
+     "name": "Toilettenpapier",
+     "spec": "",
+     "u": 1796625681355
+    },
+    {
+     "cat": "vorrat",
+     "id": "7o9j621",
+     "name": "Hühnchen vegan",
+     "spec": "Rügenwalder",
+     "u": 1796625681355
+    },
+    {
+     "cat": "kuehl",
+     "id": "f3xv1db",
+     "name": "Butter",
+     "spec": "vegan",
+     "u": 1796625681355
+    },
+    {
+     "cat": "kuehl",
+     "id": "fhf8h1n",
+     "name": "Käse",
+     "spec": "Gouda",
+     "u": 1796625681355
+    },
+    {
+     "cat": "frueh",
+     "id": "65x74wk",
+     "name": "Aufbackbrötchen",
+     "spec": "",
+     "u": 1796625681355
+    },
+    {
+     "cat": "vorrat",
+     "id": "rx7uj8q",
+     "name": "Gewürzgurken",
+     "spec": "",
+     "u": 1796625681355
+    },
+    {
+     "cat": "getraenk",
+     "id": "t62fvtl",
+     "name": "Nüsse",
+     "spec": "Nussmix",
+     "u": 1796625681355
+    },
+    {
+     "cat": "getraenk",
+     "id": "vel2soy",
+     "name": "Maiswaffeln",
+     "spec": "",
+     "u": 1796625681355
+    },
+    {
+     "cat": "getraenk",
+     "id": "y5p335y",
+     "name": "Sprudel",
+     "spec": "",
+     "u": 1796625681355
+    }
+   ],
    "kind": "cart",
    "name": "Einkaufszettel",
    "u": 1795305600000
@@ -2338,6 +2605,6 @@
    "veggie": false
   }
  ],
- "updatedAt": 1796463230898,
+ "updatedAt": 1796625684173,
  "version": 2
 }
