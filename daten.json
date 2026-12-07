@@ -1338,24 +1338,27 @@
    "items": [
     {
      "cat": "kuehl",
+     "done": 1796625729789,
      "id": "jl2t102",
      "name": "Milch",
      "spec": "normal",
-     "u": 1796625681354
+     "u": 1796625729789
     },
     {
      "cat": "kuehl",
+     "done": 1796625730091,
      "id": "ghejeek",
      "name": "Joghurt",
      "spec": "vegan, Vanille (Alpro)",
-     "u": 1796625681355
+     "u": 1796625730091
     },
     {
      "cat": "kuehl",
+     "done": 1796625730357,
      "id": "0luaef8",
      "name": "Käse",
      "spec": "vegan",
-     "u": 1796625681355
+     "u": 1796625730357
     },
     {
      "cat": "frueh",
@@ -1366,17 +1369,19 @@
     },
     {
      "cat": "kuehl",
+     "done": 1796625730658,
      "id": "4k97gvs",
      "name": "Käse",
      "spec": "Leerdammer",
-     "u": 1796625681355
+     "u": 1796625730658
     },
     {
      "cat": "obst",
+     "done": 1796625726726,
      "id": "e2g1brx",
      "name": "Möhren",
      "spec": "",
-     "u": 1796625681355
+     "u": 1796625726727
     },
     {
      "cat": "vorrat",
@@ -1401,17 +1406,19 @@
     },
     {
      "cat": "obst",
+     "done": 1796625727591,
      "id": "1dexo22",
      "name": "Kiwi",
      "spec": "",
-     "u": 1796625681355
+     "u": 1796625727591
     },
     {
      "cat": "kuehl",
+     "done": 1796625730909,
      "id": "ozj2gw7",
      "name": "Käse",
      "spec": "zarte Scheiben",
-     "u": 1796625681355
+     "u": 1796625730909
     },
     {
      "cat": "getraenk",
@@ -1485,52 +1492,59 @@
     },
     {
      "cat": "obst",
+     "done": 1796625728191,
      "id": "75szdmt",
      "name": "Tomätchen",
      "spec": "",
-     "u": 1796625681355
+     "u": 1796625728191
     },
     {
      "cat": "obst",
+     "done": 1796625728576,
      "id": "q72iiw5",
      "name": "Äpfel",
      "spec": "Elstar oder Pink Lady",
-     "u": 1796625681355
+     "u": 1796625728576
     },
     {
      "cat": "obst",
+     "done": 1796625728905,
      "id": "c44hld6",
      "name": "Bananen",
      "spec": "",
-     "u": 1796625681355
+     "u": 1796625728905
     },
     {
      "cat": "obst",
+     "done": 1796625729172,
      "id": "si27tri",
      "name": "Gurke",
      "spec": "",
-     "u": 1796625681355
+     "u": 1796625729172
     },
     {
      "cat": "kuehl",
+     "done": 1796625731158,
      "id": "xlec0or",
      "name": "Hafermilch",
      "spec": "Oatly",
-     "u": 1796625681355
+     "u": 1796625731158
     },
     {
      "cat": "kuehl",
+     "done": 1796625731423,
      "id": "4a7989r",
      "name": "Joghurt",
      "spec": "",
-     "u": 1796625681355
+     "u": 1796625731423
     },
     {
      "cat": "kuehl",
+     "done": 1796625731674,
      "id": "dng1g6f",
      "name": "Käse",
      "spec": "",
-     "u": 1796625681355
+     "u": 1796625731674
     },
     {
      "cat": "frueh",
@@ -1555,17 +1569,19 @@
     },
     {
      "cat": "kuehl",
+     "done": 1796625731993,
      "id": "f3xv1db",
      "name": "Butter",
      "spec": "vegan",
-     "u": 1796625681355
+     "u": 1796625731993
     },
     {
      "cat": "kuehl",
+     "done": 1796625732275,
      "id": "fhf8h1n",
      "name": "Käse",
      "spec": "Gouda",
-     "u": 1796625681355
+     "u": 1796625732275
     },
     {
      "cat": "frueh",
@@ -2605,6 +2621,6 @@
    "veggie": false
   }
  ],
- "updatedAt": 1796625684173,
+ "updatedAt": 1796625732527,
  "version": 2
 }
