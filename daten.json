@@ -102,19 +102,37 @@
  "deleted": {
   "item:08sv55w": 1794068104272,
   "item:0dlopmn": 1794068104272,
+  "item:0luaef8": 1796625745028,
   "item:1by1ygg": 1795374312303,
+  "item:1dexo22": 1796625745028,
   "item:3bn5qit": 1795374312303,
   "item:3snnoxx": 1795374312303,
   "item:3zn31nd": 1794068104272,
+  "item:4a7989r": 1796625745028,
+  "item:4fgimbn": 1796625745028,
+  "item:4k97gvs": 1796625745028,
   "item:4n0vs5e": 1795374312303,
   "item:50dfwim": 1795458622132,
+  "item:5op7of4": 1796625745028,
+  "item:65x74wk": 1796625745028,
+  "item:75szdmt": 1796625745028,
+  "item:7o9j621": 1796625745028,
   "item:7sb0i1d": 1794068104272,
   "item:a4qc7eg": 1794068104272,
   "item:a7ly1jq": 1795374312303,
   "item:b17ikd9": 1794068104272,
   "item:bck9zqd": 1795374312303,
+  "item:c44hld6": 1796625745028,
   "item:c9b7m3k": 1795374312303,
+  "item:cku3x8d": 1796625745028,
+  "item:dng1g6f": 1796625745028,
+  "item:dywti08": 1796625745028,
+  "item:e2g1brx": 1796625745028,
   "item:eohwcos": 1794068104272,
+  "item:f3xv1db": 1796625745028,
+  "item:fgz5wy3": 1796625745028,
+  "item:fhf8h1n": 1796625745028,
+  "item:ghejeek": 1796625745028,
   "item:glus9rl": 1794068104272,
   "item:gnyhjw3": 1794068104272,
   "item:guic7ws": 1795458611968,
@@ -123,19 +141,39 @@
   "item:hwphimb": 1794068104272,
   "item:i9sjk9r": 1795374312303,
   "item:if8gs10": 1794068104272,
+  "item:iixnuuq": 1796625745028,
+  "item:iscdvl3": 1796625745028,
+  "item:jl2t102": 1796625745028,
   "item:kc8q7wi": 1794068104272,
+  "item:khdo7i3": 1796625745028,
   "item:kw5y2xd": 1794068104272,
   "item:l1y5qs2": 1794068104272,
+  "item:li8rk7c": 1796625745028,
   "item:m9b8apt": 1794068104272,
+  "item:nohd3wx": 1796625745028,
+  "item:o46you6": 1796625745028,
+  "item:oxzidpd": 1796625745028,
+  "item:ozj2gw7": 1796625745028,
+  "item:q72iiw5": 1796625745028,
+  "item:q81qqpe": 1796625745028,
   "item:rj7516s": 1794068104272,
+  "item:rx7uj8q": 1796625745028,
+  "item:s1528vx": 1796625745028,
+  "item:si27tri": 1796625745028,
   "item:ss0lj49": 1794068104272,
   "item:t426dcv": 1794068104272,
+  "item:t62fvtl": 1796625745028,
+  "item:vel2soy": 1796625745028,
   "item:x3u5ffw": 1795374312303,
+  "item:x7zswqp": 1796625745028,
+  "item:xlec0or": 1796625745028,
   "item:xoomof5": 1795374312303,
   "item:xv3vy7n": 1794068104272,
+  "item:y5p335y": 1796625745028,
   "item:y8ps5g3": 1794068104272,
   "item:yng8htr": 1794068104272,
   "item:zb7drdz": 1794068104272,
+  "item:zq03m70": 1796625745028,
   "list:test3": 1795273840986,
   "list:testliste": 1795273601323,
   "recipe:chefkochde-r5ed": 1795605965361,
@@ -1335,290 +1373,7 @@
    "excludes": [],
    "id": "einkaufszettel",
    "includes": [],
-   "items": [
-    {
-     "cat": "kuehl",
-     "done": 1796625729789,
-     "id": "jl2t102",
-     "name": "Milch",
-     "spec": "normal",
-     "u": 1796625729789
-    },
-    {
-     "cat": "kuehl",
-     "done": 1796625730091,
-     "id": "ghejeek",
-     "name": "Joghurt",
-     "spec": "vegan, Vanille (Alpro)",
-     "u": 1796625730091
-    },
-    {
-     "cat": "kuehl",
-     "done": 1796625730357,
-     "id": "0luaef8",
-     "name": "Käse",
-     "spec": "vegan",
-     "u": 1796625730357
-    },
-    {
-     "cat": "frueh",
-     "id": "iscdvl3",
-     "name": "Toastbrot",
-     "spec": "",
-     "u": 1796625681355
-    },
-    {
-     "cat": "kuehl",
-     "done": 1796625730658,
-     "id": "4k97gvs",
-     "name": "Käse",
-     "spec": "Leerdammer",
-     "u": 1796625730658
-    },
-    {
-     "cat": "obst",
-     "done": 1796625726726,
-     "id": "e2g1brx",
-     "name": "Möhren",
-     "spec": "",
-     "u": 1796625726727
-    },
-    {
-     "cat": "vorrat",
-     "id": "4fgimbn",
-     "name": "Schwarze Bohnen",
-     "spec": "",
-     "u": 1796625681355
-    },
-    {
-     "cat": "vorrat",
-     "id": "iixnuuq",
-     "name": "Kichererbsen",
-     "spec": "",
-     "u": 1796625681355
-    },
-    {
-     "cat": "vorrat",
-     "id": "oxzidpd",
-     "name": "Tomatensuppe",
-     "spec": "",
-     "u": 1796625681355
-    },
-    {
-     "cat": "obst",
-     "done": 1796625727591,
-     "id": "1dexo22",
-     "name": "Kiwi",
-     "spec": "",
-     "u": 1796625727591
-    },
-    {
-     "cat": "kuehl",
-     "done": 1796625730909,
-     "id": "ozj2gw7",
-     "name": "Käse",
-     "spec": "zarte Scheiben",
-     "u": 1796625730909
-    },
-    {
-     "cat": "getraenk",
-     "id": "cku3x8d",
-     "name": "Orangensaft",
-     "spec": "",
-     "u": 1796625681355
-    },
-    {
-     "cat": "getraenk",
-     "id": "nohd3wx",
-     "name": "Apfelsaft",
-     "spec": "naturtrüb",
-     "u": 1796625681355
-    },
-    {
-     "cat": "vorrat",
-     "id": "dywti08",
-     "name": "Chili sin Carne",
-     "spec": "",
-     "u": 1796625681355
-    },
-    {
-     "cat": "tiefkuehl-u9u",
-     "id": "s1528vx",
-     "name": "Laugenstangen",
-     "spec": "",
-     "u": 1796625681355
-    },
-    {
-     "cat": "tiefkuehl-u9u",
-     "id": "zq03m70",
-     "name": "Pizza",
-     "spec": "vegan",
-     "u": 1796625681355
-    },
-    {
-     "cat": "vorrat",
-     "id": "fgz5wy3",
-     "name": "Tomatenmark",
-     "spec": "",
-     "u": 1796625681355
-    },
-    {
-     "cat": "tiefkuehl-u9u",
-     "id": "5op7of4",
-     "name": "Piccolinis",
-     "spec": "",
-     "u": 1796625681355
-    },
-    {
-     "cat": "tiefkuehl-u9u",
-     "id": "khdo7i3",
-     "name": "Pommes",
-     "spec": "",
-     "u": 1796625681355
-    },
-    {
-     "cat": "aufschnitt",
-     "id": "q81qqpe",
-     "name": "Salami",
-     "spec": "",
-     "u": 1796625681355
-    },
-    {
-     "cat": "aufschnitt",
-     "id": "x7zswqp",
-     "name": "Frikadellen",
-     "spec": "vegan",
-     "u": 1796625681355
-    },
-    {
-     "cat": "obst",
-     "done": 1796625728191,
-     "id": "75szdmt",
-     "name": "Tomätchen",
-     "spec": "",
-     "u": 1796625728191
-    },
-    {
-     "cat": "obst",
-     "done": 1796625728576,
-     "id": "q72iiw5",
-     "name": "Äpfel",
-     "spec": "Elstar oder Pink Lady",
-     "u": 1796625728576
-    },
-    {
-     "cat": "obst",
-     "done": 1796625728905,
-     "id": "c44hld6",
-     "name": "Bananen",
-     "spec": "",
-     "u": 1796625728905
-    },
-    {
-     "cat": "obst",
-     "done": 1796625729172,
-     "id": "si27tri",
-     "name": "Gurke",
-     "spec": "",
-     "u": 1796625729172
-    },
-    {
-     "cat": "kuehl",
-     "done": 1796625731158,
-     "id": "xlec0or",
-     "name": "Hafermilch",
-     "spec": "Oatly",
-     "u": 1796625731158
-    },
-    {
-     "cat": "kuehl",
-     "done": 1796625731423,
-     "id": "4a7989r",
-     "name": "Joghurt",
-     "spec": "",
-     "u": 1796625731423
-    },
-    {
-     "cat": "kuehl",
-     "done": 1796625731674,
-     "id": "dng1g6f",
-     "name": "Käse",
-     "spec": "",
-     "u": 1796625731674
-    },
-    {
-     "cat": "frueh",
-     "id": "li8rk7c",
-     "name": "Müsli",
-     "spec": "",
-     "u": 1796625681355
-    },
-    {
-     "cat": "haushalt",
-     "id": "o46you6",
-     "name": "Toilettenpapier",
-     "spec": "",
-     "u": 1796625681355
-    },
-    {
-     "cat": "vorrat",
-     "id": "7o9j621",
-     "name": "Hühnchen vegan",
-     "spec": "Rügenwalder",
-     "u": 1796625681355
-    },
-    {
-     "cat": "kuehl",
-     "done": 1796625731993,
-     "id": "f3xv1db",
-     "name": "Butter",
-     "spec": "vegan",
-     "u": 1796625731993
-    },
-    {
-     "cat": "kuehl",
-     "done": 1796625732275,
-     "id": "fhf8h1n",
-     "name": "Käse",
-     "spec": "Gouda",
-     "u": 1796625732275
-    },
-    {
-     "cat": "frueh",
-     "id": "65x74wk",
-     "name": "Aufbackbrötchen",
-     "spec": "",
-     "u": 1796625681355
-    },
-    {
-     "cat": "vorrat",
-     "id": "rx7uj8q",
-     "name": "Gewürzgurken",
-     "spec": "",
-     "u": 1796625681355
-    },
-    {
-     "cat": "getraenk",
-     "id": "t62fvtl",
-     "name": "Nüsse",
-     "spec": "Nussmix",
-     "u": 1796625681355
-    },
-    {
-     "cat": "getraenk",
-     "id": "vel2soy",
-     "name": "Maiswaffeln",
-     "spec": "",
-     "u": 1796625681355
-    },
-    {
-     "cat": "getraenk",
-     "id": "y5p335y",
-     "name": "Sprudel",
-     "spec": "",
-     "u": 1796625681355
-    }
-   ],
+   "items": [],
    "kind": "cart",
    "name": "Einkaufszettel",
    "u": 1795305600000
@@ -2621,6 +2376,6 @@
    "veggie": false
   }
  ],
- "updatedAt": 1796625732527,
+ "updatedAt": 1796625747940,
  "version": 2
 }
