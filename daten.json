@@ -2253,7 +2253,7 @@
   {
    "added": 1795605798376,
    "cooked": 0,
-   "course": "",
+   "course": "dessert",
    "desc": "Himmlische Crème Brûlée: Das ultimative Rezept für perfekte Karamellkruste und samtige Füllung. Gelingt sicher mit diesen Tipps!",
    "id": "creme-brulee-original-rezept-a-rm8s",
    "image": "https://img.chefkoch-cdn.de/rezepte/279041105901002/bilder/1616495/crop-960x540/creme-brulee.jpg",
@@ -2268,7 +2268,7 @@
    "steps": "",
    "time": 0,
    "title": "Crème Brûlée: Original-Rezept aus Frankreich",
-   "u": 1795605798376,
+   "u": 1796664368669,
    "url": "https://www.chefkoch.de/rezepte/279041105901002/Creme-brulee.html",
    "vegan": false,
    "veggie": false
@@ -2401,6 +2401,6 @@
    "veggie": false
   }
  ],
- "updatedAt": 1796664350161,
+ "updatedAt": 1796664371598,
  "version": 2
 }
