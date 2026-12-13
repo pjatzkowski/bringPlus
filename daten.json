@@ -1362,6 +1362,13 @@
      "name": "Testotassen/Blöcke/Gummibärchen",
      "spec": "",
      "u": 1796321751504
+    },
+    {
+     "cat": "getraenk",
+     "id": "am4sflk",
+     "name": "Kaugummi",
+     "spec": "",
+     "u": 1797196765356
     }
    ],
    "kind": "pack",
@@ -2401,6 +2408,6 @@
    "veggie": false
   }
  ],
- "updatedAt": 1796664371598,
+ "updatedAt": 1797196768295,
  "version": 2
 }
