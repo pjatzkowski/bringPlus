@@ -2085,6 +2085,13 @@
      "name": "Schleppleine",
      "spec": "",
      "u": 1797197020291
+    },
+    {
+     "cat": "fuettern",
+     "id": "1nfqfed",
+     "name": "Körbchen",
+     "spec": "",
+     "u": 1797197119469
     }
    ],
    "kind": "pack",
@@ -2440,6 +2447,6 @@
    "veggie": false
   }
  ],
- "updatedAt": 1797197039468,
+ "updatedAt": 1797197122219,
  "version": 2
 }
