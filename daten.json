@@ -2092,6 +2092,13 @@
      "name": "Körbchen",
      "spec": "",
      "u": 1797197119469
+    },
+    {
+     "cat": "fuettern",
+     "id": "gmdfja1",
+     "name": "Leine",
+     "spec": "",
+     "u": 1797197125405
     }
    ],
    "kind": "pack",
@@ -2447,6 +2454,6 @@
    "veggie": false
   }
  ],
- "updatedAt": 1797197122219,
+ "updatedAt": 1797197128348,
  "version": 2
 }
