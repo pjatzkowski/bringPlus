@@ -2071,6 +2071,13 @@
      "name": "Näpfe",
      "spec": "",
      "u": 1797196972820
+    },
+    {
+     "cat": "fuettern",
+     "id": "9okc35f",
+     "name": "Hundefutter",
+     "spec": "",
+     "u": 1797196983296
     }
    ],
    "kind": "pack",
@@ -2426,6 +2433,6 @@
    "veggie": false
   }
  ],
- "updatedAt": 1797196975760,
+ "updatedAt": 1797196986098,
  "version": 2
 }
