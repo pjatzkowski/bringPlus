@@ -2080,11 +2080,11 @@
      "u": 1797197036693
     },
     {
-     "cat": "fuettern",
+     "cat": "kleidung",
      "id": "qq1ksit",
      "name": "Schleppleine",
      "spec": "",
-     "u": 1797197020291
+     "u": 1797197204015
     },
     {
      "cat": "fuettern",
@@ -2468,6 +2468,6 @@
    "veggie": false
   }
  ],
- "updatedAt": 1797197198902,
+ "updatedAt": 1797197206779,
  "version": 2
 }
