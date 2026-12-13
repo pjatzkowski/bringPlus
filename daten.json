@@ -2106,6 +2106,13 @@
      "name": "Leckerli",
      "spec": "",
      "u": 1797197166231
+    },
+    {
+     "cat": "haushalt",
+     "id": "dzyt03p",
+     "name": "Klobeutel",
+     "spec": "",
+     "u": 1797197182034
     }
    ],
    "kind": "pack",
@@ -2461,6 +2468,6 @@
    "veggie": false
   }
  ],
- "updatedAt": 1797197169192,
+ "updatedAt": 1797197185016,
  "version": 2
 }
