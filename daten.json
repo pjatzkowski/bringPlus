@@ -179,7 +179,7 @@
   "recipe:chefkochde-r5ed": 1795605965361,
   "recipe:instagramcom-7d4t": 1795277956078
  },
- "listOrderU": 1796463143124,
+ "listOrderU": 1797196949411,
  "lists": [
   {
    "emoji": "🧺",
@@ -2058,6 +2058,16 @@
    "kind": "pack",
    "name": "Packliste Anika",
    "u": 1796463143124
+  },
+  {
+   "emoji": "🐶",
+   "excludes": [],
+   "id": "minka",
+   "includes": [],
+   "items": [],
+   "kind": "pack",
+   "name": "Minka",
+   "u": 1797196949411
   }
  ],
  "recipes": [
@@ -2408,6 +2418,6 @@
    "veggie": false
   }
  ],
- "updatedAt": 1797196768295,
+ "updatedAt": 1797196952409,
  "version": 2
 }
