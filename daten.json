@@ -2077,7 +2077,7 @@
      "id": "9okc35f",
      "name": "Hundefutter",
      "spec": "",
-     "u": 1797196983296
+     "u": 1797197036693
     },
     {
      "cat": "fuettern",
@@ -2440,6 +2440,6 @@
    "veggie": false
   }
  ],
- "updatedAt": 1797197023480,
+ "updatedAt": 1797197039468,
  "version": 2
 }
