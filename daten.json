@@ -2087,11 +2087,11 @@
      "u": 1797197204015
     },
     {
-     "cat": "fuettern",
+     "cat": "camping",
      "id": "1nfqfed",
      "name": "Körbchen",
      "spec": "",
-     "u": 1797197119469
+     "u": 1797197221085
     },
     {
      "cat": "kleidung",
@@ -2468,6 +2468,6 @@
    "veggie": false
   }
  ],
- "updatedAt": 1797197206779,
+ "updatedAt": 1797197224238,
  "version": 2
 }
