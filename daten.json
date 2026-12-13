@@ -2064,7 +2064,15 @@
    "excludes": [],
    "id": "minka",
    "includes": [],
-   "items": [],
+   "items": [
+    {
+     "cat": "fuettern",
+     "id": "97bykcq",
+     "name": "Näpfe",
+     "spec": "",
+     "u": 1797196972820
+    }
+   ],
    "kind": "pack",
    "name": "Minka",
    "u": 1797196949411
@@ -2418,6 +2426,6 @@
    "veggie": false
   }
  ],
- "updatedAt": 1797196952409,
+ "updatedAt": 1797196975760,
  "version": 2
 }
