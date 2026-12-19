@@ -2466,8 +2466,31 @@
    "url": "https://www.lecker.de/pistazien-tiramisu-mit-pistazien-creme-129725.html",
    "vegan": false,
    "veggie": false
+  },
+  {
+   "added": 1797666668239,
+   "cooked": 0,
+   "course": "fruehstueck",
+   "desc": "Diese Pancakes sind komplett vegan und trotzdem unglaublich fluffig…",
+   "id": "vegane-pancakes-ub6n",
+   "image": "https://img.youtube.com/vi/DvduZ8Ue4VM/maxresdefault.jpg",
+   "ingredients": [],
+   "kids": true,
+   "lastCooked": null,
+   "note": "",
+   "ratings": {},
+   "seasons": [],
+   "servings": 0,
+   "source": "YouTube",
+   "steps": "",
+   "time": 0,
+   "title": "Vegane Pancakes 🥞✨",
+   "u": 1797666668239,
+   "url": "https://youtube.com/shorts/DvduZ8Ue4VM?is=-59vZEnDxPsqaUY_",
+   "vegan": true,
+   "veggie": true
   }
  ],
- "updatedAt": 1797197224238,
+ "updatedAt": 1797666671099,
  "version": 2
 }
