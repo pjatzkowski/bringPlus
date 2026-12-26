@@ -2489,8 +2489,31 @@
    "url": "https://youtube.com/shorts/DvduZ8Ue4VM?is=-59vZEnDxPsqaUY_",
    "vegan": true,
    "veggie": true
+  },
+  {
+   "added": 1798289141098,
+   "cooked": 0,
+   "course": "fruehstueck",
+   "desc": "Diese veganen French Toasts kommen direkt aus dem Frühstücks-Paradies. Toppt sie mit euren liebsten Toppings, egal ob Sahne, Beeren oder Schokolade.",
+   "id": "veganer-french-toast-xhip",
+   "image": "https://assets.zuckerjagdwurst.com/cdn-cgi/image/width=1200,height=630,quality=75,format=auto,fit=cover/assets/cb82206a-1923-55e8-91d9-73736c412e46/de/43c1739a-b3f8-5370-952f-a693e68fd63d.jpg",
+   "ingredients": [],
+   "kids": false,
+   "lastCooked": null,
+   "note": "",
+   "ratings": {},
+   "seasons": [],
+   "servings": 0,
+   "source": "Zucker&Jagdwurst",
+   "steps": "",
+   "time": 0,
+   "title": "Veganer French Toast",
+   "u": 1798289141098,
+   "url": "https://www.zuckerjagdwurst.com/de/rezepte/veganer-french-toast-arme-ritter",
+   "vegan": true,
+   "veggie": true
   }
  ],
- "updatedAt": 1797666671099,
+ "updatedAt": 1798289143998,
  "version": 2
 }
