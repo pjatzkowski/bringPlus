@@ -2512,8 +2512,31 @@
    "url": "https://www.zuckerjagdwurst.com/de/rezepte/veganer-french-toast-arme-ritter",
    "vegan": true,
    "veggie": true
+  },
+  {
+   "added": 1798533849121,
+   "cooked": 0,
+   "course": "",
+   "desc": "Ich habe dieses süchtig machende Originalrezept bei meiner Gastmutter in der Normandie kennengelernt, als ich für einen Schüleraustausch in Frankreich",
+   "id": "original-croque-madame-m9q8",
+   "image": "https://www.kitchenstories.com/wp-content/uploads/sites/13/2026/09/e6a05d43bf949a49ddf85636e57d622f-72b98cdb-e259-48ef-b1e3-9581e8d03a4e.jpg",
+   "ingredients": [],
+   "kids": true,
+   "lastCooked": null,
+   "note": "",
+   "ratings": {},
+   "seasons": [],
+   "servings": 0,
+   "source": "Kitchen Stories",
+   "steps": "",
+   "time": 0,
+   "title": "Original Croque Madame",
+   "u": 1798533849121,
+   "url": "https://www.kitchenstories.com/original-croque-madame-8824/217920",
+   "vegan": false,
+   "veggie": false
   }
  ],
- "updatedAt": 1798289143998,
+ "updatedAt": 1798533851889,
  "version": 2
 }
